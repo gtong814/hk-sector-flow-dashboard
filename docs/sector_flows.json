@@ -1,6 +1,331 @@
 {
-  "updated_at": "2026-12-26 10:35:31 HKT",
-  "source": "akshare_stock_hk_spot_em",
-  "status": "error:Push2RateLimitError",
-  "sectors": []
+  "updated_at": "2026-12-26 10:40:11 HKT",
+  "source": "yfinance_fallback (close*volume proxy)",
+  "status": "ok",
+  "sectors": [
+    {
+      "sector": "科技巨頭",
+      "matched_count": 5,
+      "total_configured": 5,
+      "avg_chg_pct": 0.42,
+      "turnover_sum_hkd": 0.0,
+      "est_net_flow_hkd": 0.0,
+      "leaders": [
+        {
+          "code": "00700",
+          "name": "0700.HK",
+          "price": 358.8,
+          "chg_pct": -0.5,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": -0.0
+        },
+        {
+          "code": "09988",
+          "name": "9988.HK",
+          "price": 83.65,
+          "chg_pct": -0.24,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": -0.0
+        },
+        {
+          "code": "03690",
+          "name": "3690.HK",
+          "price": 71.4,
+          "chg_pct": 0.63,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        }
+      ],
+      "stocks": [
+        {
+          "code": "00700",
+          "name": "0700.HK",
+          "price": 358.8,
+          "chg_pct": -0.5,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": -0.0
+        },
+        {
+          "code": "09988",
+          "name": "9988.HK",
+          "price": 83.65,
+          "chg_pct": -0.24,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": -0.0
+        },
+        {
+          "code": "03690",
+          "name": "3690.HK",
+          "price": 71.4,
+          "chg_pct": 0.63,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        },
+        {
+          "code": "01810",
+          "name": "1810.HK",
+          "price": 25.22,
+          "chg_pct": 2.11,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        },
+        {
+          "code": "09618",
+          "name": "9618.HK",
+          "price": 107.1,
+          "chg_pct": 0.09,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        }
+      ]
+    },
+    {
+      "sector": "機器人與AI",
+      "matched_count": 5,
+      "total_configured": 5,
+      "avg_chg_pct": 1.46,
+      "turnover_sum_hkd": 0.0,
+      "est_net_flow_hkd": 0.0,
+      "leaders": [
+        {
+          "code": "09880",
+          "name": "9880.HK",
+          "price": 78.35,
+          "chg_pct": 6.82,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        },
+        {
+          "code": "02276",
+          "name": "2276.HK",
+          "price": 38.82,
+          "chg_pct": -0.46,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": -0.0
+        },
+        {
+          "code": "00020",
+          "name": "0020.HK",
+          "price": 1.0,
+          "chg_pct": 1.01,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        }
+      ],
+      "stocks": [
+        {
+          "code": "09880",
+          "name": "9880.HK",
+          "price": 78.35,
+          "chg_pct": 6.82,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        },
+        {
+          "code": "02276",
+          "name": "2276.HK",
+          "price": 38.82,
+          "chg_pct": -0.46,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": -0.0
+        },
+        {
+          "code": "00020",
+          "name": "0020.HK",
+          "price": 1.0,
+          "chg_pct": 1.01,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        },
+        {
+          "code": "00697",
+          "name": "0697.HK",
+          "price": 1.355,
+          "chg_pct": 1.12,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        },
+        {
+          "code": "06693",
+          "name": "6693.HK",
+          "price": 29.98,
+          "chg_pct": -1.19,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": -0.0
+        }
+      ]
+    },
+    {
+      "sector": "半導體",
+      "matched_count": 2,
+      "total_configured": 2,
+      "avg_chg_pct": 0.1,
+      "turnover_sum_hkd": 0.0,
+      "est_net_flow_hkd": 0.0,
+      "leaders": [
+        {
+          "code": "00981",
+          "name": "0981.HK",
+          "price": 44.04,
+          "chg_pct": -0.99,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": -0.0
+        },
+        {
+          "code": "01347",
+          "name": "1347.HK",
+          "price": 67.6,
+          "chg_pct": 1.2,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        }
+      ],
+      "stocks": [
+        {
+          "code": "00981",
+          "name": "0981.HK",
+          "price": 44.04,
+          "chg_pct": -0.99,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": -0.0
+        },
+        {
+          "code": "01347",
+          "name": "1347.HK",
+          "price": 67.6,
+          "chg_pct": 1.2,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        }
+      ]
+    },
+    {
+      "sector": "生物醫藥",
+      "matched_count": 3,
+      "total_configured": 3,
+      "avg_chg_pct": 1.31,
+      "turnover_sum_hkd": 0.0,
+      "est_net_flow_hkd": 0.0,
+      "leaders": [
+        {
+          "code": "01177",
+          "name": "1177.HK",
+          "price": 6.29,
+          "chg_pct": -0.63,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": -0.0
+        },
+        {
+          "code": "02269",
+          "name": "2269.HK",
+          "price": 52.6,
+          "chg_pct": 3.85,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        },
+        {
+          "code": "01801",
+          "name": "1801.HK",
+          "price": 85.35,
+          "chg_pct": 0.71,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        }
+      ],
+      "stocks": [
+        {
+          "code": "01177",
+          "name": "1177.HK",
+          "price": 6.29,
+          "chg_pct": -0.63,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": -0.0
+        },
+        {
+          "code": "02269",
+          "name": "2269.HK",
+          "price": 52.6,
+          "chg_pct": 3.85,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        },
+        {
+          "code": "01801",
+          "name": "1801.HK",
+          "price": 85.35,
+          "chg_pct": 0.71,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        }
+      ]
+    },
+    {
+      "sector": "金融保險",
+      "matched_count": 4,
+      "total_configured": 4,
+      "avg_chg_pct": 0.36,
+      "turnover_sum_hkd": 0.0,
+      "est_net_flow_hkd": 0.0,
+      "leaders": [
+        {
+          "code": "02318",
+          "name": "2318.HK",
+          "price": 51.25,
+          "chg_pct": 0.79,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        },
+        {
+          "code": "01299",
+          "name": "1299.HK",
+          "price": 73.1,
+          "chg_pct": 0.07,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        },
+        {
+          "code": "00388",
+          "name": "0388.HK",
+          "price": 358.4,
+          "chg_pct": 0.17,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        }
+      ],
+      "stocks": [
+        {
+          "code": "02318",
+          "name": "2318.HK",
+          "price": 51.25,
+          "chg_pct": 0.79,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        },
+        {
+          "code": "01299",
+          "name": "1299.HK",
+          "price": 73.1,
+          "chg_pct": 0.07,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        },
+        {
+          "code": "00388",
+          "name": "0388.HK",
+          "price": 358.4,
+          "chg_pct": 0.17,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        },
+        {
+          "code": "00005",
+          "name": "0005.HK",
+          "price": 123.5,
+          "chg_pct": 0.41,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        }
+      ]
+    }
+  ]
 }
