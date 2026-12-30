@@ -1,373 +1,97 @@
 {
-  "updated_at": "2026-12-30 00:45:10 HKT",
+  "updated_at": "2026-12-31 00:28:12 HKT",
   "source": "yfinance_fallback (close*volume proxy)",
   "status": "ok",
   "sectors": [
     {
-      "sector": "機器人-自動化",
-      "matched_count": 5,
-      "total_configured": 5,
-      "avg_chg_pct": -0.53,
-      "turnover_sum_hkd": 306337353.0,
-      "est_net_flow_hkd": 3600827.0,
-      "leaders": [
-        {
-          "code": "00631",
-          "name": "三一國際",
-          "price": 8.08,
-          "chg_pct": 0.37,
-          "turnover_hkd": 89372879.0,
-          "est_flow_hkd": 89372879.0
-        },
-        {
-          "code": "01882",
-          "name": "海天國際",
-          "price": 18.07,
-          "chg_pct": 3.43,
-          "turnover_hkd": 37253491.0,
-          "est_flow_hkd": 37253491.0
-        },
-        {
-          "code": "01157",
-          "name": "中聯重科",
-          "price": 5.555,
-          "chg_pct": 0.36,
-          "turnover_hkd": 28342720.0,
-          "est_flow_hkd": 28342720.0
-        }
-      ],
-      "stocks": [
-        {
-          "code": "00631",
-          "name": "三一國際",
-          "price": 8.08,
-          "chg_pct": 0.37,
-          "turnover_hkd": 89372879.0,
-          "est_flow_hkd": 89372879.0
-        },
-        {
-          "code": "01882",
-          "name": "海天國際",
-          "price": 18.07,
-          "chg_pct": 3.43,
-          "turnover_hkd": 37253491.0,
-          "est_flow_hkd": 37253491.0
-        },
-        {
-          "code": "01157",
-          "name": "中聯重科",
-          "price": 5.555,
-          "chg_pct": 0.36,
-          "turnover_hkd": 28342720.0,
-          "est_flow_hkd": 28342720.0
-        },
-        {
-          "code": "00285",
-          "name": "比亞迪電子",
-          "price": 17.88,
-          "chg_pct": -2.08,
-          "turnover_hkd": 64050913.0,
-          "est_flow_hkd": -64050913.0
-        },
-        {
-          "code": "01651",
-          "name": "津上機床中國",
-          "price": 40.66,
-          "chg_pct": -4.73,
-          "turnover_hkd": 87317350.0,
-          "est_flow_hkd": -87317350.0
-        }
-      ]
-    },
-    {
-      "sector": "機器人-零部件",
-      "matched_count": 8,
-      "total_configured": 8,
-      "avg_chg_pct": -4.07,
-      "turnover_sum_hkd": 487851349.0,
-      "est_net_flow_hkd": -481226933.0,
-      "leaders": [
-        {
-          "code": "00558",
-          "name": "力勁科技",
-          "price": 0.885,
-          "chg_pct": 11.32,
-          "turnover_hkd": 3312208.0,
-          "est_flow_hkd": 3312208.0
-        },
-        {
-          "code": "01286",
-          "name": "鷹普精密",
-          "price": 4.455,
-          "chg_pct": -4.19,
-          "turnover_hkd": 5207895.0,
-          "est_flow_hkd": -5207895.0
-        },
-        {
-          "code": "03952",
-          "name": "來福諧波",
-          "price": 31.1,
-          "chg_pct": -11.55,
-          "turnover_hkd": 19882230.0,
-          "est_flow_hkd": -19882230.0
-        }
-      ],
-      "stocks": [
-        {
-          "code": "00558",
-          "name": "力勁科技",
-          "price": 0.885,
-          "chg_pct": 11.32,
-          "turnover_hkd": 3312208.0,
-          "est_flow_hkd": 3312208.0
-        },
-        {
-          "code": "01286",
-          "name": "鷹普精密",
-          "price": 4.455,
-          "chg_pct": -4.19,
-          "turnover_hkd": 5207895.0,
-          "est_flow_hkd": -5207895.0
-        },
-        {
-          "code": "03952",
-          "name": "來福諧波",
-          "price": 31.1,
-          "chg_pct": -11.55,
-          "turnover_hkd": 19882230.0,
-          "est_flow_hkd": -19882230.0
-        },
-        {
-          "code": "01316",
-          "name": "耐世特",
-          "price": 4.885,
-          "chg_pct": -4.22,
-          "turnover_hkd": 24639653.0,
-          "est_flow_hkd": -24639653.0
-        },
-        {
-          "code": "00179",
-          "name": "德昌電機控股",
-          "price": 13.43,
-          "chg_pct": -6.54,
-          "turnover_hkd": 48933885.0,
-          "est_flow_hkd": -48933885.0
-        },
-        {
-          "code": "00425",
-          "name": "敏實集團",
-          "price": 24.58,
-          "chg_pct": -3.3,
-          "turnover_hkd": 79324576.0,
-          "est_flow_hkd": -79324576.0
-        },
-        {
-          "code": "02692",
-          "name": "兆威機電",
-          "price": 35.3,
-          "chg_pct": -9.25,
-          "turnover_hkd": 141497964.0,
-          "est_flow_hkd": -141497964.0
-        },
-        {
-          "code": "02050",
-          "name": "三花智控",
-          "price": 22.32,
-          "chg_pct": -4.86,
-          "turnover_hkd": 165052938.0,
-          "est_flow_hkd": -165052938.0
-        }
-      ]
-    },
-    {
-      "sector": "機器人-本體",
-      "matched_count": 8,
-      "total_configured": 8,
-      "avg_chg_pct": -5.64,
-      "turnover_sum_hkd": 899143597.0,
-      "est_net_flow_hkd": -898986949.0,
-      "leaders": [
-        {
-          "code": "02563",
-          "name": "樂動機器人",
-          "price": 3.66,
-          "chg_pct": 0.55,
-          "turnover_hkd": 78324.0,
-          "est_flow_hkd": 78324.0
-        },
-        {
-          "code": "02252",
-          "name": "微創機器人-B",
-          "price": 21.18,
-          "chg_pct": 0.0,
-          "turnover_hkd": 0.0,
-          "est_flow_hkd": 0.0
-        },
-        {
-          "code": "03275",
-          "name": "微億智造",
-          "price": 11.9,
-          "chg_pct": -0.83,
-          "turnover_hkd": 4489870.0,
-          "est_flow_hkd": -4489870.0
-        }
-      ],
-      "stocks": [
-        {
-          "code": "02563",
-          "name": "樂動機器人",
-          "price": 3.66,
-          "chg_pct": 0.55,
-          "turnover_hkd": 78324.0,
-          "est_flow_hkd": 78324.0
-        },
-        {
-          "code": "02252",
-          "name": "微創機器人-B",
-          "price": 21.18,
-          "chg_pct": 0.0,
-          "turnover_hkd": 0.0,
-          "est_flow_hkd": 0.0
-        },
-        {
-          "code": "03275",
-          "name": "微億智造",
-          "price": 11.9,
-          "chg_pct": -0.83,
-          "turnover_hkd": 4489870.0,
-          "est_flow_hkd": -4489870.0
-        },
-        {
-          "code": "02675",
-          "name": "精鋒醫療-B",
-          "price": 22.58,
-          "chg_pct": -9.75,
-          "turnover_hkd": 4999212.0,
-          "est_flow_hkd": -4999212.0
-        },
-        {
-          "code": "06600",
-          "name": "臥安機械人",
-          "price": 29.16,
-          "chg_pct": -9.33,
-          "turnover_hkd": 27591192.0,
-          "est_flow_hkd": -27591192.0
-        },
-        {
-          "code": "02432",
-          "name": "越疆",
-          "price": 17.18,
-          "chg_pct": -8.47,
-          "turnover_hkd": 55675227.0,
-          "est_flow_hkd": -55675227.0
-        },
-        {
-          "code": "02590",
-          "name": "極智嘉-W",
-          "price": 5.985,
-          "chg_pct": -9.73,
-          "turnover_hkd": 109726598.0,
-          "est_flow_hkd": -109726598.0
-        },
-        {
-          "code": "09880",
-          "name": "優必選",
-          "price": 72.45,
-          "chg_pct": -7.53,
-          "turnover_hkd": 696583174.0,
-          "est_flow_hkd": -696583174.0
-        }
-      ]
-    },
-    {
-      "sector": "機器人-感測器",
+      "sector": "機器人-跨界生態",
       "matched_count": 7,
       "total_configured": 7,
-      "avg_chg_pct": -4.11,
-      "turnover_sum_hkd": 968613555.0,
-      "est_net_flow_hkd": -968613555.0,
+      "avg_chg_pct": 1.99,
+      "turnover_sum_hkd": 5182614675.0,
+      "est_net_flow_hkd": 4291162291.0,
       "leaders": [
         {
-          "code": "06088",
-          "name": "鴻騰精密",
-          "price": 2.165,
-          "chg_pct": -6.28,
-          "turnover_hkd": 26112065.0,
-          "est_flow_hkd": -26112065.0
+          "code": "00992",
+          "name": "聯想集團",
+          "price": 19.71,
+          "chg_pct": 7.41,
+          "turnover_hkd": 1956882287.0,
+          "est_flow_hkd": 1956882287.0
         },
         {
-          "code": "01478",
-          "name": "丘鈦科技",
-          "price": 3.805,
-          "chg_pct": -1.04,
-          "turnover_hkd": 28293980.0,
-          "est_flow_hkd": -28293980.0
+          "code": "01810",
+          "name": "小米集團-W",
+          "price": 23.98,
+          "chg_pct": 0.17,
+          "turnover_hkd": 1607317573.0,
+          "est_flow_hkd": 1607317573.0
         },
         {
-          "code": "01415",
-          "name": "高偉電子",
-          "price": 19.46,
-          "chg_pct": -4.98,
-          "turnover_hkd": 39542718.0,
-          "est_flow_hkd": -39542718.0
+          "code": "01211",
+          "name": "比亞迪股份",
+          "price": 55.7,
+          "chg_pct": 1.27,
+          "turnover_hkd": 769941389.0,
+          "est_flow_hkd": 769941389.0
         }
       ],
       "stocks": [
         {
-          "code": "06088",
-          "name": "鴻騰精密",
-          "price": 2.165,
-          "chg_pct": -6.28,
-          "turnover_hkd": 26112065.0,
-          "est_flow_hkd": -26112065.0
+          "code": "00992",
+          "name": "聯想集團",
+          "price": 19.71,
+          "chg_pct": 7.41,
+          "turnover_hkd": 1956882287.0,
+          "est_flow_hkd": 1956882287.0
         },
         {
-          "code": "01478",
-          "name": "丘鈦科技",
-          "price": 3.805,
-          "chg_pct": -1.04,
-          "turnover_hkd": 28293980.0,
-          "est_flow_hkd": -28293980.0
+          "code": "01810",
+          "name": "小米集團-W",
+          "price": 23.98,
+          "chg_pct": 0.17,
+          "turnover_hkd": 1607317573.0,
+          "est_flow_hkd": 1607317573.0
         },
         {
-          "code": "01415",
-          "name": "高偉電子",
-          "price": 19.46,
-          "chg_pct": -4.98,
-          "turnover_hkd": 39542718.0,
-          "est_flow_hkd": -39542718.0
+          "code": "01211",
+          "name": "比亞迪股份",
+          "price": 55.7,
+          "chg_pct": 1.27,
+          "turnover_hkd": 769941389.0,
+          "est_flow_hkd": 769941389.0
         },
         {
-          "code": "02498",
-          "name": "速騰聚創",
-          "price": 13.35,
-          "chg_pct": -6.45,
-          "turnover_hkd": 46089488.0,
-          "est_flow_hkd": -46089488.0
+          "code": "00175",
+          "name": "吉利汽車",
+          "price": 14.38,
+          "chg_pct": 1.99,
+          "turnover_hkd": 385889014.0,
+          "est_flow_hkd": 385889014.0
         },
         {
-          "code": "02018",
-          "name": "瑞聲科技",
-          "price": 35.24,
-          "chg_pct": -3.82,
-          "turnover_hkd": 154162850.0,
-          "est_flow_hkd": -154162850.0
+          "code": "00697",
+          "name": "首程控股",
+          "price": 1.385,
+          "chg_pct": 4.14,
+          "turnover_hkd": 16858220.0,
+          "est_flow_hkd": 16858220.0
         },
         {
-          "code": "02382",
-          "name": "舜宇光學科技",
-          "price": 65.5,
-          "chg_pct": -2.02,
-          "turnover_hkd": 270323478.0,
-          "est_flow_hkd": -270323478.0
+          "code": "02015",
+          "name": "理想汽車-W",
+          "price": 46.58,
+          "chg_pct": -0.85,
+          "turnover_hkd": 214910486.0,
+          "est_flow_hkd": -214910486.0
         },
         {
-          "code": "02525",
-          "name": "禾賽-W",
-          "price": 17.23,
-          "chg_pct": -4.17,
-          "turnover_hkd": 404088976.0,
-          "est_flow_hkd": -404088976.0
+          "code": "09868",
+          "name": "小鵬汽車-W",
+          "price": 36.06,
+          "chg_pct": -0.17,
+          "turnover_hkd": 230815706.0,
+          "est_flow_hkd": -230815706.0
         }
       ]
     },
@@ -375,191 +99,467 @@
       "sector": "機器人-AI晶片",
       "matched_count": 8,
       "total_configured": 8,
-      "avg_chg_pct": -5.69,
-      "turnover_sum_hkd": 1599691168.0,
-      "est_net_flow_hkd": -1593215790.0,
+      "avg_chg_pct": 1.44,
+      "turnover_sum_hkd": 1046312410.0,
+      "est_net_flow_hkd": 875146068.0,
       "leaders": [
-        {
-          "code": "02121",
-          "name": "創新奇智",
-          "price": 3.055,
-          "chg_pct": 1.83,
-          "turnover_hkd": 3237689.0,
-          "est_flow_hkd": 3237689.0
-        },
-        {
-          "code": "02533",
-          "name": "黑芝麻智能",
-          "price": 4.56,
-          "chg_pct": -9.16,
-          "turnover_hkd": 23140632.0,
-          "est_flow_hkd": -23140632.0
-        },
-        {
-          "code": "06810",
-          "name": "商米科技-W",
-          "price": 294.0,
-          "chg_pct": -1.74,
-          "turnover_hkd": 32957400.0,
-          "est_flow_hkd": -32957400.0
-        }
-      ],
-      "stocks": [
-        {
-          "code": "02121",
-          "name": "創新奇智",
-          "price": 3.055,
-          "chg_pct": 1.83,
-          "turnover_hkd": 3237689.0,
-          "est_flow_hkd": 3237689.0
-        },
-        {
-          "code": "02533",
-          "name": "黑芝麻智能",
-          "price": 4.56,
-          "chg_pct": -9.16,
-          "turnover_hkd": 23140632.0,
-          "est_flow_hkd": -23140632.0
-        },
-        {
-          "code": "06810",
-          "name": "商米科技-W",
-          "price": 294.0,
-          "chg_pct": -1.74,
-          "turnover_hkd": 32957400.0,
-          "est_flow_hkd": -32957400.0
-        },
-        {
-          "code": "06682",
-          "name": "第四範式",
-          "price": 20.0,
-          "chg_pct": -5.12,
-          "turnover_hkd": 93170760.0,
-          "est_flow_hkd": -93170760.0
-        },
         {
           "code": "01392",
           "name": "海清智元",
-          "price": 4.5,
-          "chg_pct": -11.33,
-          "turnover_hkd": 98325000.0,
-          "est_flow_hkd": -98325000.0
-        },
-        {
-          "code": "00068",
-          "name": "群核科技",
-          "price": 3.06,
-          "chg_pct": -7.55,
-          "turnover_hkd": 219301016.0,
-          "est_flow_hkd": -219301016.0
-        },
-        {
-          "code": "00020",
-          "name": "商湯-W",
-          "price": 0.925,
-          "chg_pct": -7.5,
-          "turnover_hkd": 379413932.0,
-          "est_flow_hkd": -379413932.0
+          "price": 5.15,
+          "chg_pct": 14.44,
+          "turnover_hkd": 338002231.0,
+          "est_flow_hkd": 338002231.0
         },
         {
           "code": "09660",
           "name": "地平線機器人-W",
-          "price": 3.445,
-          "chg_pct": -4.97,
-          "turnover_hkd": 750144739.0,
-          "est_flow_hkd": -750144739.0
-        }
-      ]
-    },
-    {
-      "sector": "機器人-跨界生態",
-      "matched_count": 7,
-      "total_configured": 7,
-      "avg_chg_pct": -3.89,
-      "turnover_sum_hkd": 6592540227.0,
-      "est_net_flow_hkd": -6592540227.0,
-      "leaders": [
-        {
-          "code": "00697",
-          "name": "首程控股",
-          "price": 1.33,
-          "chg_pct": -1.85,
-          "turnover_hkd": 13824020.0,
-          "est_flow_hkd": -13824020.0
+          "price": 3.485,
+          "chg_pct": 1.16,
+          "turnover_hkd": 245875236.0,
+          "est_flow_hkd": 245875236.0
         },
         {
-          "code": "02015",
-          "name": "理想汽車-W",
-          "price": 46.98,
-          "chg_pct": -3.65,
-          "turnover_hkd": 294082300.0,
-          "est_flow_hkd": -294082300.0
-        },
-        {
-          "code": "00175",
-          "name": "吉利汽車",
-          "price": 14.1,
-          "chg_pct": -4.28,
-          "turnover_hkd": 422295449.0,
-          "est_flow_hkd": -422295449.0
+          "code": "00020",
+          "name": "商湯-W",
+          "price": 0.935,
+          "chg_pct": 1.08,
+          "turnover_hkd": 207569105.0,
+          "est_flow_hkd": 207569105.0
         }
       ],
       "stocks": [
         {
-          "code": "00697",
-          "name": "首程控股",
-          "price": 1.33,
-          "chg_pct": -1.85,
-          "turnover_hkd": 13824020.0,
-          "est_flow_hkd": -13824020.0
+          "code": "01392",
+          "name": "海清智元",
+          "price": 5.15,
+          "chg_pct": 14.44,
+          "turnover_hkd": 338002231.0,
+          "est_flow_hkd": 338002231.0
         },
         {
-          "code": "02015",
-          "name": "理想汽車-W",
-          "price": 46.98,
-          "chg_pct": -3.65,
-          "turnover_hkd": 294082300.0,
-          "est_flow_hkd": -294082300.0
+          "code": "09660",
+          "name": "地平線機器人-W",
+          "price": 3.485,
+          "chg_pct": 1.16,
+          "turnover_hkd": 245875236.0,
+          "est_flow_hkd": 245875236.0
         },
         {
-          "code": "00175",
-          "name": "吉利汽車",
-          "price": 14.1,
-          "chg_pct": -4.28,
-          "turnover_hkd": 422295449.0,
-          "est_flow_hkd": -422295449.0
+          "code": "00020",
+          "name": "商湯-W",
+          "price": 0.935,
+          "chg_pct": 1.08,
+          "turnover_hkd": 207569105.0,
+          "est_flow_hkd": 207569105.0
         },
         {
-          "code": "09868",
-          "name": "小鵬汽車-W",
-          "price": 36.12,
-          "chg_pct": -5.84,
-          "turnover_hkd": 468670170.0,
-          "est_flow_hkd": -468670170.0
+          "code": "00068",
+          "name": "群核科技",
+          "price": 3.175,
+          "chg_pct": 3.76,
+          "turnover_hkd": 128350961.0,
+          "est_flow_hkd": 128350961.0
         },
         {
-          "code": "00992",
-          "name": "聯想集團",
-          "price": 18.35,
-          "chg_pct": -3.01,
-          "turnover_hkd": 700605033.0,
-          "est_flow_hkd": -700605033.0
+          "code": "06682",
+          "name": "第四範式",
+          "price": 20.2,
+          "chg_pct": 1.0,
+          "turnover_hkd": 40931706.0,
+          "est_flow_hkd": 40931706.0
         },
         {
-          "code": "01211",
-          "name": "比亞迪股份",
-          "price": 55.0,
-          "chg_pct": -3.51,
-          "turnover_hkd": 1012150590.0,
-          "est_flow_hkd": -1012150590.0
+          "code": "02121",
+          "name": "創新奇智",
+          "price": 3.005,
+          "chg_pct": -1.64,
+          "turnover_hkd": 888579.0,
+          "est_flow_hkd": -888579.0
         },
         {
-          "code": "01810",
-          "name": "小米集團-W",
-          "price": 23.94,
-          "chg_pct": -5.08,
-          "turnover_hkd": 3680912665.0,
-          "est_flow_hkd": -3680912665.0
+          "code": "02533",
+          "name": "黑芝麻智能",
+          "price": 4.555,
+          "chg_pct": -0.11,
+          "turnover_hkd": 15331592.0,
+          "est_flow_hkd": -15331592.0
+        },
+        {
+          "code": "06810",
+          "name": "商米科技-W",
+          "price": 270.0,
+          "chg_pct": -8.16,
+          "turnover_hkd": 69363000.0,
+          "est_flow_hkd": -69363000.0
+        }
+      ]
+    },
+    {
+      "sector": "機器人-零部件",
+      "matched_count": 8,
+      "total_configured": 8,
+      "avg_chg_pct": 2.93,
+      "turnover_sum_hkd": 370017083.0,
+      "est_net_flow_hkd": 368420493.0,
+      "leaders": [
+        {
+          "code": "02692",
+          "name": "兆威機電",
+          "price": 37.0,
+          "chg_pct": 4.82,
+          "turnover_hkd": 111281237.0,
+          "est_flow_hkd": 111281237.0
+        },
+        {
+          "code": "02050",
+          "name": "三花智控",
+          "price": 22.74,
+          "chg_pct": 1.88,
+          "turnover_hkd": 94412954.0,
+          "est_flow_hkd": 94412954.0
+        },
+        {
+          "code": "00425",
+          "name": "敏實集團",
+          "price": 24.98,
+          "chg_pct": 1.63,
+          "turnover_hkd": 92563388.0,
+          "est_flow_hkd": 92563388.0
+        }
+      ],
+      "stocks": [
+        {
+          "code": "02692",
+          "name": "兆威機電",
+          "price": 37.0,
+          "chg_pct": 4.82,
+          "turnover_hkd": 111281237.0,
+          "est_flow_hkd": 111281237.0
+        },
+        {
+          "code": "02050",
+          "name": "三花智控",
+          "price": 22.74,
+          "chg_pct": 1.88,
+          "turnover_hkd": 94412954.0,
+          "est_flow_hkd": 94412954.0
+        },
+        {
+          "code": "00425",
+          "name": "敏實集團",
+          "price": 24.98,
+          "chg_pct": 1.63,
+          "turnover_hkd": 92563388.0,
+          "est_flow_hkd": 92563388.0
+        },
+        {
+          "code": "00179",
+          "name": "德昌電機控股",
+          "price": 13.86,
+          "chg_pct": 3.2,
+          "turnover_hkd": 30241729.0,
+          "est_flow_hkd": 30241729.0
+        },
+        {
+          "code": "03952",
+          "name": "來福諧波",
+          "price": 34.52,
+          "chg_pct": 11.0,
+          "turnover_hkd": 21954720.0,
+          "est_flow_hkd": 21954720.0
+        },
+        {
+          "code": "01286",
+          "name": "鷹普精密",
+          "price": 4.58,
+          "chg_pct": 2.81,
+          "turnover_hkd": 10048520.0,
+          "est_flow_hkd": 10048520.0
+        },
+        {
+          "code": "01316",
+          "name": "耐世特",
+          "price": 4.93,
+          "chg_pct": 0.92,
+          "turnover_hkd": 8716240.0,
+          "est_flow_hkd": 8716240.0
+        },
+        {
+          "code": "00558",
+          "name": "力勁科技",
+          "price": 0.86,
+          "chg_pct": -2.82,
+          "turnover_hkd": 798295.0,
+          "est_flow_hkd": -798295.0
+        }
+      ]
+    },
+    {
+      "sector": "機器人-自動化",
+      "matched_count": 5,
+      "total_configured": 5,
+      "avg_chg_pct": 3.5,
+      "turnover_sum_hkd": 456416917.0,
+      "est_net_flow_hkd": 238425145.0,
+      "leaders": [
+        {
+          "code": "00631",
+          "name": "三一國際",
+          "price": 9.165,
+          "chg_pct": 13.43,
+          "turnover_hkd": 250337712.0,
+          "est_flow_hkd": 250337712.0
+        },
+        {
+          "code": "01651",
+          "name": "津上機床中國",
+          "price": 42.44,
+          "chg_pct": 4.38,
+          "turnover_hkd": 73698119.0,
+          "est_flow_hkd": 73698119.0
+        },
+        {
+          "code": "01882",
+          "name": "海天國際",
+          "price": 18.1,
+          "chg_pct": 0.17,
+          "turnover_hkd": 23385200.0,
+          "est_flow_hkd": 23385200.0
+        }
+      ],
+      "stocks": [
+        {
+          "code": "00631",
+          "name": "三一國際",
+          "price": 9.165,
+          "chg_pct": 13.43,
+          "turnover_hkd": 250337712.0,
+          "est_flow_hkd": 250337712.0
+        },
+        {
+          "code": "01651",
+          "name": "津上機床中國",
+          "price": 42.44,
+          "chg_pct": 4.38,
+          "turnover_hkd": 73698119.0,
+          "est_flow_hkd": 73698119.0
+        },
+        {
+          "code": "01882",
+          "name": "海天國際",
+          "price": 18.1,
+          "chg_pct": 0.17,
+          "turnover_hkd": 23385200.0,
+          "est_flow_hkd": 23385200.0
+        },
+        {
+          "code": "01157",
+          "name": "中聯重科",
+          "price": 5.535,
+          "chg_pct": -0.36,
+          "turnover_hkd": 51027164.0,
+          "est_flow_hkd": -51027164.0
+        },
+        {
+          "code": "00285",
+          "name": "比亞迪電子",
+          "price": 17.86,
+          "chg_pct": -0.11,
+          "turnover_hkd": 57968722.0,
+          "est_flow_hkd": -57968722.0
+        }
+      ]
+    },
+    {
+      "sector": "機器人-感測器",
+      "matched_count": 7,
+      "total_configured": 7,
+      "avg_chg_pct": 1.49,
+      "turnover_sum_hkd": 611634086.0,
+      "est_net_flow_hkd": 145284650.0,
+      "leaders": [
+        {
+          "code": "02382",
+          "name": "舜宇光學科技",
+          "price": 66.35,
+          "chg_pct": 1.3,
+          "turnover_hkd": 184954403.0,
+          "est_flow_hkd": 184954403.0
+        },
+        {
+          "code": "02018",
+          "name": "瑞聲科技",
+          "price": 35.64,
+          "chg_pct": 1.14,
+          "turnover_hkd": 78318899.0,
+          "est_flow_hkd": 78318899.0
+        },
+        {
+          "code": "01415",
+          "name": "高偉電子",
+          "price": 19.77,
+          "chg_pct": 1.59,
+          "turnover_hkd": 43998136.0,
+          "est_flow_hkd": 43998136.0
+        }
+      ],
+      "stocks": [
+        {
+          "code": "02382",
+          "name": "舜宇光學科技",
+          "price": 66.35,
+          "chg_pct": 1.3,
+          "turnover_hkd": 184954403.0,
+          "est_flow_hkd": 184954403.0
+        },
+        {
+          "code": "02018",
+          "name": "瑞聲科技",
+          "price": 35.64,
+          "chg_pct": 1.14,
+          "turnover_hkd": 78318899.0,
+          "est_flow_hkd": 78318899.0
+        },
+        {
+          "code": "01415",
+          "name": "高偉電子",
+          "price": 19.77,
+          "chg_pct": 1.59,
+          "turnover_hkd": 43998136.0,
+          "est_flow_hkd": 43998136.0
+        },
+        {
+          "code": "06088",
+          "name": "鴻騰精密",
+          "price": 2.26,
+          "chg_pct": 4.39,
+          "turnover_hkd": 28790140.0,
+          "est_flow_hkd": 28790140.0
+        },
+        {
+          "code": "01478",
+          "name": "丘鈦科技",
+          "price": 3.915,
+          "chg_pct": 2.89,
+          "turnover_hkd": 22385970.0,
+          "est_flow_hkd": 22385970.0
+        },
+        {
+          "code": "02498",
+          "name": "速騰聚創",
+          "price": 13.5,
+          "chg_pct": 1.12,
+          "turnover_hkd": 20011820.0,
+          "est_flow_hkd": 20011820.0
+        },
+        {
+          "code": "02525",
+          "name": "禾賽-W",
+          "price": 16.89,
+          "chg_pct": -1.97,
+          "turnover_hkd": 233174718.0,
+          "est_flow_hkd": -233174718.0
+        }
+      ]
+    },
+    {
+      "sector": "機器人-本體",
+      "matched_count": 8,
+      "total_configured": 8,
+      "avg_chg_pct": 0.98,
+      "turnover_sum_hkd": 701481417.0,
+      "est_net_flow_hkd": -507908729.0,
+      "leaders": [
+        {
+          "code": "02590",
+          "name": "極智嘉-W",
+          "price": 6.215,
+          "chg_pct": 3.84,
+          "turnover_hkd": 53215317.0,
+          "est_flow_hkd": 53215317.0
+        },
+        {
+          "code": "02432",
+          "name": "越疆",
+          "price": 17.29,
+          "chg_pct": 0.64,
+          "turnover_hkd": 20737973.0,
+          "est_flow_hkd": 20737973.0
+        },
+        {
+          "code": "06600",
+          "name": "臥安機械人",
+          "price": 29.86,
+          "chg_pct": 2.4,
+          "turnover_hkd": 13508664.0,
+          "est_flow_hkd": 13508664.0
+        }
+      ],
+      "stocks": [
+        {
+          "code": "02590",
+          "name": "極智嘉-W",
+          "price": 6.215,
+          "chg_pct": 3.84,
+          "turnover_hkd": 53215317.0,
+          "est_flow_hkd": 53215317.0
+        },
+        {
+          "code": "02432",
+          "name": "越疆",
+          "price": 17.29,
+          "chg_pct": 0.64,
+          "turnover_hkd": 20737973.0,
+          "est_flow_hkd": 20737973.0
+        },
+        {
+          "code": "06600",
+          "name": "臥安機械人",
+          "price": 29.86,
+          "chg_pct": 2.4,
+          "turnover_hkd": 13508664.0,
+          "est_flow_hkd": 13508664.0
+        },
+        {
+          "code": "03275",
+          "name": "微億智造",
+          "price": 12.0,
+          "chg_pct": 0.84,
+          "turnover_hkd": 9211200.0,
+          "est_flow_hkd": 9211200.0
+        },
+        {
+          "code": "02563",
+          "name": "樂動機器人",
+          "price": 3.675,
+          "chg_pct": 2.51,
+          "turnover_hkd": 113190.0,
+          "est_flow_hkd": 113190.0
+        },
+        {
+          "code": "02252",
+          "name": "微創機器人-B",
+          "price": 21.18,
+          "chg_pct": 0.0,
+          "turnover_hkd": 0.0,
+          "est_flow_hkd": 0.0
+        },
+        {
+          "code": "02675",
+          "name": "精鋒醫療-B",
+          "price": 22.32,
+          "chg_pct": -1.15,
+          "turnover_hkd": 6678144.0,
+          "est_flow_hkd": -6678144.0
+        },
+        {
+          "code": "09880",
+          "name": "優必選",
+          "price": 71.55,
+          "chg_pct": -1.24,
+          "turnover_hkd": 598016929.0,
+          "est_flow_hkd": -598016929.0
         }
       ]
     }
